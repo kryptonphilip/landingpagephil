@@ -1,0 +1,107 @@
+* {padding: 0%;
+    margin: 0;
+}
+.header{
+   display: flex;
+   align-items: center;
+   justify-content:space-between;
+   background-color:rgb(221, 215, 165) ;
+   padding: 0.9rem;
+}
+.header .nav .nav-area{
+    display: flex;
+    justify-content: space-between;
+    list-style: none;
+    margin-right: 2rem;
+}
+.header .nav .nav-area .nav-list .nav-link {
+    text-decoration: none; 
+    color:  rgb(99, 18, 23) ;
+}
+.header .nav .nav-area{
+    gap: 1.1rem;
+    font-size: 1.3rem;
+}
+.logo h1{
+    color:  rgb(99, 18, 23);
+    margin-left: 1rem;
+    cursor: pointer;
+}
+.header .nav .nav-area .nav-list .nav-link:hover{
+    background-color: #4b1abe;
+    color: red;
+    padding: 1rem 1rem;
+    border-radius: 0.5rem ;
+    text-decoration: none;
+}
+.logo h1:hover{
+    color: red;
+    background-color: #4b1abe;
+    border-radius: 0.5rem;
+}
+.main_image{
+    display: flex;
+    justify-content: space-between;
+    padding: 1rem 2rem;
+    background-color: rgb(99, 18, 23);
+    /* height:100vh; */
+    
+}
+.portrait2 img{
+    height: 80vh;
+    /* width: 100vh; */
+}
+.title_name{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    /* text-align: center; */
+    /* margin-right: 15rem; */
+    /* margin-left: 2rem; */
+    margin-top: none;
+    padding: .2rem 3rem;
+    background-color:
+    width: 50%;
+    /* height: 20vh; */
+    color: rgb(221, 215, 165);
+    font-size: 1.3rem;
+    font-weight: 300;
+   
+}
+.title_head{
+    font-size: 3rem;
+    /* background-color: green; */
+    font-weight: 600;
+}
+.main_image .title_name button{
+    color: black;
+    background-color: rgb(221, 215, 165);
+    margin-top: 4rem;
+    font-size: 25px;
+    border-radius: 5rem;
+    
+}
+.main_image .title_name p{
+    font-weight: 11;
+    color: rgb(171, 181, 146);
+}
+.second_page{
+    background-color:rgb(221, 215, 165) ;
+}
+.services_title{
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 5px;
+    color: rgb(99, 18, 23);
+}
+.services_row{
+    background-color: rgb(221, 215, 165);
+    gap: 20px;
+}
+.services_row img{
+    display: flex;
+    justify-content: center;
+    width: 300px;
+    height: auto;
+    align-items: center;
+}

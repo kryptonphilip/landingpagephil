@@ -1,0 +1,123 @@
+* {
+  padding: 0%;
+  margin: 0;
+}
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: rgb(221, 215, 165);
+  padding: 0.9rem;
+}
+.header .nav .nav-area {
+  display: flex;
+  justify-content: space-between;
+  list-style: none;
+  margin-right: 2rem;
+}
+.header .nav .nav-area .nav-list .nav-link {
+  text-decoration: none;
+  padding: 1rem 1rem;
+  color: rgb(99, 18, 23);
+}
+.header .nav .nav-area {
+  gap: 0.1rem;
+  font-size: 1.2rem;
+}
+.logo h1 {
+  color: rgb(99, 18, 23);
+  margin-left: 1rem;
+  cursor: pointer;
+}
+.nav-link:hover {
+  background-color: #4b1abe;
+  color: rgb(222, 163, 24);
+  border-radius: 0.5rem;
+  text-decoration: none;
+}
+.logo h1:hover {
+  color: rgb(222, 163, 24);
+  background-color: #4b1abe;
+  border-radius: 0.5rem;
+}
+.main_image {
+  display: flex;
+  justify-content: space-between;
+  padding: 1rem 2rem;
+  background-color: rgb(99, 18, 23);
+  /* height:100vh; */
+}
+.portrait2 img {
+  height: 80vh;
+  /* width: 100vh; */
+}
+.title_name {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  /* text-align: center; */
+  /* margin-right: 15rem; */
+  /* margin-left: 2rem; */
+  margin-top: none;
+  padding: 0.2rem 3rem;
+  width: 50%;
+  /* height: 20vh; */
+  color: rgb(221, 215, 165);
+  font-size: 1.3rem;
+  font-weight: 300;
+}
+.title_head {
+  font-size: 3rem;
+  /* background-color: green; */
+  font-weight: 600;
+}
+.title_name button {
+  color: black;
+  background-color: rgb(221, 215, 165);
+  margin-top: 4rem;
+  font-size: 25px;
+  border-radius: 5rem;
+}
+.title_head button:hover {
+  background-color: #4b1abe;
+  color: rgb(222, 163, 24);
+}
+.main_image .title_name p {
+  font-weight: 11;
+  color: rgb(171, 181, 146);
+}
+.second_page {
+  background-color: rgb(221, 215, 165);
+}
+.services_title {
+  text-align: center;
+  font-size: 32px;
+  color: rgb(99, 18, 23);
+}
+.new_cont {
+  display: flex;
+  background-color: rgb(221, 215, 165);
+  gap: 5.5rem;
+  padding-left: 5%;
+}
+.image_row {
+  width: 25vw;
+}
+.image_row img {
+  width: 100%;
+}
+.image_row p {
+  text-align: center;
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: rgb(99, 18, 23);
+}
+.footer-button {
+  background-color: rgb(99, 18, 23);
+}
+.footer-button p {
+  color: rgb(221, 215, 165);
+  text-align: center;
+  font-size: 1.1rem;
+  padding: 0.2rem 0.2rem;
+}
